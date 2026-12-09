@@ -443,44 +443,64 @@ ul {
 		font-size: 20px;
 
 		h2 {
-			margin-bottom: 30px;
+			margin-bottom: 26px;
 			color: $light-blue;
 			font-size: 26px;
 		}
 
+		/* 文章列表：整块左对齐，标题在左、日期在右。
+		   原来是 text-align: center —— 标题长短不一，左边缘参差不齐，
+		   19 条堆在一起眼睛没法沿着一条线扫读。 */
 		ul {
-
 			padding: 0px;
+			margin: 0 auto;
+			max-width: 460px;
+			text-align: left;
 
 			li {
-				margin-bottom: 8px;
-				font-size: 18px;
+				display: flex;
+				align-items: baseline;
+				justify-content: space-between;
+				gap: 14px;
+				margin-bottom: 0px;
+				padding: 9px 0px;
+				font-size: 17px;
+				line-height: 1.5;
+				border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+
+				a {
+					flex: 1 1 auto;
+					min-width: 0px;
+					white-space: normal;   /* 长标题允许换行，别顶着日期 */
+					color: $white;
+				}
 
 				a:hover {
-					color: $light-medium;
+					color: $light-blue;
 				}
 
 				small {
-					font-size: 8px;
-					margin-top: -10px;
-					padding-top: 0px;
+					flex: 0 0 auto;
+					margin: 0px;
+					padding: 0px;
+					font-size: 12px;        /* 原来是 8px，等于看不见 */
 					color: $light-medium;
+					font-variant-numeric: tabular-nums;
+					letter-spacing: 0.3px;
 				}
-
 			}
 
-			li:nth-last-of-type(1) {
+			li:last-child {
+				border-bottom: 0px;
+			}
 
-				small {
-					font-size: 16px;
-				}
-
+			li:hover small {
+				color: $word-color;
 			}
 		}
 
 		a, a:active {
 			color: $white;
-			white-space: nowrap;
 		}
 
 		a:hover {
