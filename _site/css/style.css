@@ -368,6 +368,9 @@ ul {
   font-size: 32px;
 }
 .index .links {
+  /* 2026-12-09 用户要求：图标行离上面的 ASCII logo 太远，50px -> 20px。
+     只覆盖首页（.index 作用域内），抽屉菜单的 .links 保持原样。 */
+  margin-top: 20px;
   font-size: 2em;
 }
 .index .articles {
