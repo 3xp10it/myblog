@@ -27,8 +27,7 @@ make-smaller-titles: true
             <!--
             <h1 class="header author-header" itemprop="headline">{{ site.title }}</h1>
             -->
-            <p class="header author-header" itemprop="headline" style="font-family: 'Great Vibes', cursive;">{{ site.title }}</p>
-
+            <!-- 2026-12-09 去掉手写体站名（Great Vibes 的 quanyechavshuo），用户觉得不美观 -->
             <div class="author-text">
                 <div id="title_description">{{ site.title_description }}</div>
                 <br><a href='mailto:quanyechavshuo@gmail.com'><font color='pink'>contact<font></a>
@@ -68,8 +67,7 @@ make-smaller-titles: true
 
             <div class="articles">
 
-              <h2>Latest Articles</h2>
-
+              <!-- 2026-12-09 去掉 "Latest Articles" 标题 -->
               <ul>
                   {% for post in site.posts limit: site.post_limit %}
 
