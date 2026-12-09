@@ -16,7 +16,8 @@ github_repository: https://github.com/3xp10it/3xp10it.github.io
 post_limit: 99999
 
 # Social usernames/URLs
-twitter_username: quanyechavshuo
+# 2026-12-09 用户不要 twitter 图标了，注释掉即可（social_links.html 里是 if 判断）
+#twitter_username: quanyechavshuo
 github_username:  3xp10it
 
 # Footer
